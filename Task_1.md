@@ -86,3 +86,26 @@ Uniform Resource Locator (URL) is web address
 ![HTTP Method](https://github.com/user-attachments/assets/9ba308cc-7fe1-44a8-aff9-5af5235acd45)
 
 ---
+## HTTP Request: Headers and Body
+# Request Headers 
+  allow extra information to be conveyed to the web server about the request.
+- **Common Request Headers**
+  - **Host** ( Host: tryhackme.com ) name of the web server the request.
+  - **User-Agent** ( User-Agent: Mozilla/5.0 ) information about the web browser the request is coming from.
+  - **Referer** (Referer: https://www.google.com/) URL from which the request came from.
+  - **Cookie** (Cookie: user_type=student; room=introtowebapplication; room_status=in_progress) Information the web server previously asked the web browser to store is held in cookies.
+  - Content-Type (Content-Type: application/json) format of data is in the request.
+
+# Request Body
+  - **URL Encoded (application/x-www-form-urlencoded)**
+     Format data is structured in pairs of key and value ( key=value) Multiple pairs separated by (&) ( key1=value1&key2=value2 ).
+  - **Form Data (multipart/form-data)**
+      Allows multiple data blocks to be sent where each block is separated by a boundary string. used to send binary data ( uploading files , images )
+  - **JSON (application/json)**
+      data can be sent using the JSON (JavaScript Object Notation) structure. Data is formatted in pairs of name : value. Multiple pairs are separated by commas, all contained within curly braces { }.
+  - **XML (application/xml)**
+       data is structured inside labels called tags, which have an opening and closing.
+
+![Headers Task](https://github.com/user-attachments/assets/79293779-7dcd-4cfb-89a0-d21524385b0d)
+
+
