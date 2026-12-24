@@ -35,3 +35,10 @@ Uniform Resource Locator (URL) is web address
 ![Uniform Resource Locator](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Uniform%20Resource%20Locator.png?raw=true)
 
 ---
+
+## HTTP Messages
+  packets of data exchanged between a user (the client) and the web server.
+- **There are two types of HTTP messages**
+- HTTP Requests: Sent by the user to trigger actions on the web application.
+- HTTP Responses: Sent by the server in response to the user’s request.
+![HTTP](https://github.com/user-attachments/assets/66a4068e-79a3-4909-9f22-bf9a9bc65b76")
