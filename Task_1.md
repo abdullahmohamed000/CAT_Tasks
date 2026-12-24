@@ -41,4 +41,4 @@ Uniform Resource Locator (URL) is web address
 - **There are two types of HTTP messages**
 - HTTP Requests: Sent by the user to trigger actions on the web application.
 - HTTP Responses: Sent by the server in response to the user’s request.
-![HTTP](https://github.com/user-attachments/assets/66a4068e-79a3-4909-9f22-bf9a9bc65b76")
+![HTTP](https://github.com/user-attachments/assets/66a4068e-79a3-4909-9f22-bf9a9bc65b76)
