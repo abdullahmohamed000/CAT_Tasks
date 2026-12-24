@@ -22,3 +22,13 @@
 Uniform Resource Locator (URL) is web address
 
 ![URL](https://github.com/user-attachments/assets/1bff56ce-e29b-48f8-81fe-f3dbbfeeb634)
+
+- **key components**
+- **Scheme** protocol used to access the website (HTTP , HTTPS)
+- **User** username and password to log in website. But not safe because other people see information (not used today).
+- **Host/Domain** most important part of the URL and domain name unique. These fake domains are often used in phishing attacks (Typosquatting).
+- **Port** port number helps direct your browser to the right service on the web server (80 for HTTP , 443 for HTTPS)
+- **Path** show page or file on the server. Websites need to secure paths to make sure only authorised users can access sensitive resources.
+- **Query String** starts with question mark (?) used for search terms or form inputs. users can modify. important to handle them securely to prevent attacks injections.
+- **Fragment**  start hash symbol (#) helps point to a specific section of a webpage. . Users can modify. important to check and clean up any data here to avoid issues injection attacks.
+
