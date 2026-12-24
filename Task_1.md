@@ -21,5 +21,4 @@
 
 Uniform Resource Locator (URL) is web address
 
-![URL](<img width="1140" height="270" alt="image" src="https://github.com/user-attachments/assets/1bff56ce-e29b-48f8-81fe-f3dbbfeeb634" />
-)
+![URL](https://github.com/user-attachments/assets/1bff56ce-e29b-48f8-81fe-f3dbbfeeb634)
