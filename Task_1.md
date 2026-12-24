@@ -108,4 +108,5 @@ Uniform Resource Locator (URL) is web address
 
 ![Headers Task](https://github.com/user-attachments/assets/79293779-7dcd-4cfb-89a0-d21524385b0d)
 
+---
 
