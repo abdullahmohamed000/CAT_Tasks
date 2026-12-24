@@ -50,3 +50,7 @@ Uniform Resource Locator (URL) is web address
 - **Body** actual data is stored.
   - **request** the body include data the user wants to send to the server (form data).
   - **response** it’s where the server puts the content that the user requested (webpage , API data).
+
+![HTTP Messages](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/HTTP%20Messages.png?raw=true)
+
+
