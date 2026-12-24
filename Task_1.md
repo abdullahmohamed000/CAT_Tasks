@@ -53,4 +53,33 @@ Uniform Resource Locator (URL) is web address
 
 ![HTTP Messages](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/HTTP%20Messages.png?raw=true)
 
+---
+## HTTP Request: Request Line and Methods
+  what a user sends to a web server to interact with a web application.
+
+![HTTP Messages](https://github.com/user-attachments/assets/9799b80e-b865-4e39-9005-11a63fdcf966>)
+
+- **Request Line** first part of HTTP request.
+  - It has three main parts (HTTP method , URL path, HTTP version)
+  -  **HTTP Methods** tells the server what action the user wants to perform.
+    -  **GET** Used to **fetch** data from the server without making any changes (show plaintext)
+    -  **POST** **Sends** data to the server. used to Create or Update. **Reminder** Always validate and clean the input to avoid attacks (SQL injection , XSS).
+    -  **PUT** Replaces or updates something on the server. **Reminder** Make sure the user is authorised to make changes before accepting the request.
+    -  **DELETE** Removes something from the server. **Reminder** Make sure only authorised users can delete resources.
+    -  **Few others used in specific cases**
+      - **PATCH** Updates part of a resource (small changes).
+      - **HEAD** Works like GET but only retrieves headers.
+      - **OPTIONS** Tells you what methods are available for a specific resource.
+      - **TRACE**  It shows which methods are allowed often for debugging. Many servers disable it for security reasons.
+      - **CONNECT** Used to create a secure connection.
+
+- **URL Path** Tells the server where to find the resource the user is asking for.
+
+- **HTTP Version**
+  shows the protocol version.
+  - **HTTP/0.9** The first version only supported GET requests.
+  - **HTTP/1.0** Added headers and better support for different types of content, improving caching.
+  - **HTTP/1.1** Brought persistent connections chunked transfer encoding and better caching. It’s still widely used today.
+  - **HTTP/2** Multiplexing, header compression, and prioritisation for faster performance.
+  - **HTTP/3** uses a new protocol (QUIC) for quicker and more secure connections.
 
