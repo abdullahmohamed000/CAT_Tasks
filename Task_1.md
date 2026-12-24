@@ -17,3 +17,9 @@
 ![Web Application Overview](https://raw.githubusercontent.com/abdullahmohamed000/CAT_Tasks/refs/heads/main/Web%20Application%20Overview.png)
 
 ---
+## Uniform Resource Locator
+
+Uniform Resource Locator (URL) is web address
+
+![URL](<img width="1140" height="270" alt="image" src="https://github.com/user-attachments/assets/1bff56ce-e29b-48f8-81fe-f3dbbfeeb634" />
+)
