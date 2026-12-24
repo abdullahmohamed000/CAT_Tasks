@@ -41,4 +41,12 @@ Uniform Resource Locator (URL) is web address
 - **There are two types of HTTP messages**
 - HTTP Requests: Sent by the user to trigger actions on the web application.
 - HTTP Responses: Sent by the server in response to the user’s request.
+
 ![HTTP](https://github.com/user-attachments/assets/66a4068e-79a3-4909-9f22-bf9a9bc65b76)
+
+- **Start Line** It tells you what kind of message is being sent—whether it's a request from the user or a response from the server.
+- **Headers** made up of key-value pairs provide information sent with HTTP requests and responses.
+- **Empty Line** divider that separates the header from the body it’s essential because it shows where the headers stop.
+- **Body** actual data is stored.
+  - **request** the body include data the user wants to send to the server (form data).
+  - **response** it’s where the server puts the content that the user requested (webpage , API data).
