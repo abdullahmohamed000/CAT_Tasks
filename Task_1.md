@@ -83,3 +83,6 @@ Uniform Resource Locator (URL) is web address
   - **HTTP/2** Multiplexing, header compression, and prioritisation for faster performance.
   - **HTTP/3** uses a new protocol (QUIC) for quicker and more secure connections.
 
+![HTTP Method](https://github.com/user-attachments/assets/9ba308cc-7fe1-44a8-aff9-5af5235acd45)
+
+---
