@@ -13,3 +13,4 @@
   - Database stored and modified and retrieved data.
   - There are many other Infrastructure components underpinning Web Applications (web servers , application servers , storage , networking devices).
   - WAF (Web Application Firewall) optional component for web applications. It helps filter out dangerous requests away from the Web Server and provides an element of protection.
+![Web Application Overview](images/database.png)
