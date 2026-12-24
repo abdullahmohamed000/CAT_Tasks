@@ -57,7 +57,7 @@ Uniform Resource Locator (URL) is web address
 ## HTTP Request: Request Line and Methods
   what a user sends to a web server to interact with a web application.
 
-![HTTP Messages](https://github.com/user-attachments/assets/9799b80e-b865-4e39-9005-11a63fdcf966>)
+![HTTP Messages](https://github.com/user-attachments/assets/9799b80e-b865-4e39-9005-11a63fdcf966)
 
 - **Request Line** first part of HTTP request.
   - It has three main parts (HTTP method , URL path, HTTP version)
