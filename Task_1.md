@@ -15,3 +15,5 @@
   - WAF (Web Application Firewall) optional component for web applications. It helps filter out dangerous requests away from the Web Server and provides an element of protection.
 
 ![Web Application Overview](https://raw.githubusercontent.com/abdullahmohamed000/CAT_Tasks/refs/heads/main/Web%20Application%20Overview.png)
+
+---
