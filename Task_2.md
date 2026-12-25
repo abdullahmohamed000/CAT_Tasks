@@ -53,4 +53,16 @@ A firewall is configured to allow any communication going to and from the MAC ad
 
 ![flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/IP%20and%20MAC.png?raw=true)
 
+## Ping (ICMP)
+Ping is one of the most fundamental network tools available to us. Ping uses ICMP (Internet Control Message Protocol) packets to determine the performance of a connection between devices, for example, if the connection exists or is reliable.
+
+`ping IP address or website URL`
+
+![ping](https://github.com/user-attachments/assets/7c53db7f-d736-4ea8-aa7b-237d80ffce99)
+
+![ping flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/ping%20flag.png?raw=true)
+
+![ping task](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Ping%20task.png?raw=true)
+
+![ping task](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Task2.png?raw=true)
 
