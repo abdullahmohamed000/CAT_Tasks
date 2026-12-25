@@ -23,7 +23,7 @@ Type of Network:
 # IP Addresses (Internet Protocol)
 IP Address can be used as a way of identifying a host on a network for a period of time.
 
-![IP address](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/MAC.png?raw=true)
+![IP address](https://github.com/user-attachments/assets/fddb3029-e0be-4be4-8cb6-10cf06434d1a)
 
 IP address is a set of numbers that are divided into four octets. The value of each octet will summarise to be the IP address of the device on the network.
 
@@ -40,7 +40,7 @@ MAC address is a twelve-character hexadecimal number (a base sixteen numbering s
 
 The first six characters represent the company that made the network interface, and the last six is a unique number.
 
-![MAC address](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/394caee97fb1b9f7b5a5f7a7ea0a9f71.png)
+![MAC address](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/MAC.png?raw=true)
 
 Interesting thing with MAC addresses is that they can be faked or "spoofed" in a process known as spoofing. This spoofing occurs when a networked device pretends to identify as another using its MAC address.
 A firewall is configured to allow any communication going to and from the MAC address of the administrator. If a device were to pretend or "spoof" this MAC address, the firewall would now think that it is receiving communication from the administrator when it isn't.
