@@ -147,3 +147,5 @@ The **Status Code** is the number that tells you if the request succeeded or fai
 
 # Response Body
   Is where the actual data lives—things like HTML, JSON, images, etc., that the server sends back to the client.
+
+![Response Headers and Body](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Response%20Headers%20and%20Body.png?raw=true)
