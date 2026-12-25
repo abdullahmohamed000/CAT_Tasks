@@ -109,4 +109,27 @@ Uniform Resource Locator (URL) is web address
 ![Headers Task](https://github.com/user-attachments/assets/79293779-7dcd-4cfb-89a0-d21524385b0d)
 
 ---
+## Status Line and Status Codes
+# Status Line
+   First line in every HTTP response. It gives you three key pieces of info:
+     1. **HTTP Version**: Version of HTTP is being used.
+     2. **Status Code**: Three-digit number showing the outcome of your request.
+     3. **Reason Phrase**: Short message explaining the status code.
+
+# Status Codes and Reason Phrases
+The **Status Code** is the number that tells you if the request succeeded or failed, while the **Reason Phrase** explains what happened. These codes fall into five main categories:
+1. **Informational Responses (100-199)**: Server has received part of the request and is waiting for the rest. It’s a "keep going" signal.
+2. **Successful Responses (200-299)**: The server processed the request and sent back the requested data.
+3. **Redirection Messages (300-399)**: Resource you requested has moved to a different location, usually providing the new URL.
+4. **Client Error Responses (400-499)**: Problem with the request. Maybe the URL is wrong, or you’re missing some required info, like authentication.
+5. **Server Error Responses (500-599)**: Server encountered an error while trying to fulfil the request. These are usually server-side issues and not the client’s fault.
+
+**Common Status Codes**
+- 100 (Continue): The server got the first part of the request and is ready for the rest.
+- 200 (OK): The request was successful, and the server is sending back the requested resource.
+- 301 (Moved Permanently): The resource you’re requesting has been permanently moved to a new URL.
+- 404 (Not Found): The server couldn’t find the resource at the given URL.
+- 500 (Internal Server Error): Something went wrong on the server’s end, and it couldn’t process your request.
+
+![Status Line and Status Codes Task](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Status%20Line%20and%20Status%20Codes.png?raw=true)
 
