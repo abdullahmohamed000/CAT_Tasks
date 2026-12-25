@@ -155,11 +155,51 @@ The **Status Code** is the number that tells you if the request succeeded or fai
 HTTP Security Headers help improve the overall security of the web application by providing mitigations against attacks like Cross-Site Scripting (XSS), clickjacking.
 
 # Content-Security-Policy (CSP)
-A CSP header is an additional security layer that can help mitigate against common attacks like Cross-Site Scripting (XSS).
-example CSP header:
+CSP header is an additional security layer that can help mitigate against common attacks like Cross-Site Scripting (XSS).
+Example CSP header:
 
 ` Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.tryhackme.com; style-src 'self' `
 
-**default-src**: default policy of self, which means only the current website.
-**script-src** policy for where scripts can be loaded from, which is self along with scripts hosted on `https://cdn.tryhackme.com `
-**style-src** policy for where style CSS style sheets can be loaded from the current website (self).
+- **default-src**: default policy of self, which means only the current website.
+
+- **script-src** policy for where scripts can be loaded from, which is self along with scripts hosted on `https://cdn.tryhackme.com `
+
+- **style-src** policy for where style CSS style sheets can be loaded from the current website (self).
+
+# Strict-Transport-Security (HSTS)
+HSTS header ensures that web browsers will always connect over HTTPS.
+Example of HSTS:
+
+ `Strict-Transport-Security: max-age=63072000; includeSubDomains; preload`
+
+ - **max-age**: Expiry time in seconds for this setting.
+
+ - **includeSubDomains**: optional setting that instructs the browser to also apply this setting to all subdomains.
+
+ - **preload**: optional setting allows the website to be included in preload lists. Browsers can use preload lists to enforce HSTS before even having their first visit to a website.
+
+# X-Content-Type-Options
+X-Content-Type-Options header can be used to instruct browsers not to guess the MIME type of a resource but only use the Content-Type header.
+Example:
+
+`X-Content-Type-Options: nosniff`
+
+- **nosniff**: Directive instructs the browser not to sniff or guess the MIME type.
+
+# Referrer-Policy
+This header controls the amount of information sent to the destination web server when a user is redirected from the source web server.
+Examples of Referrer-Policy:
+
+- `Referrer-Policy: no-referrer`
+- `Referrer-Policy: same-origin`
+- `Referrer-Policy: strict-origin`
+- `Referrer-Policy: strict-origin-when-cross-origin`
+
+- **no-referrer**: completely disables any information being sent about the referrer.
+
+- **same-origin**: policy will only send referrer information when the destination is part of the same origin.
+
+- **strict-origin**: policy only sends the referrer as the origin when the protocol stays the same.
+
+- **strict-origin-when-cross-origin**: similar to strict-origin except for same-origin requests, where it sends the full URL path in the origin header.
+
