@@ -149,3 +149,12 @@ The **Status Code** is the number that tells you if the request succeeded or fai
   Is where the actual data lives—things like HTML, JSON, images, etc., that the server sends back to the client.
 
 ![Response Headers and Body](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Response%20Headers%20and%20Body.png?raw=true)
+
+---
+## Security Headers
+HTTP Security Headers help improve the overall security of the web application by providing mitigations against attacks like Cross-Site Scripting (XSS), clickjacking.
+
+# Content-Security-Policy (CSP)
+A CSP header is an additional security layer that can help mitigate against common attacks like Cross-Site Scripting (XSS).
+example CSP header:
+` Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.tryhackme.com; style-src 'self' `
