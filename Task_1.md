@@ -205,4 +205,5 @@ Examples of Referrer-Policy:
 
 ![Security Headers](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Security%20Headers.png?raw=true)
 
+---
 
