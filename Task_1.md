@@ -32,7 +32,7 @@ Uniform Resource Locator (URL) is web address
 - **Query String** starts with question mark (?) used for search terms or form inputs. users can modify. important to handle them securely to prevent attacks injections.
 - **Fragment**  start hash symbol (#) helps point to a specific section of a webpage. . Users can modify. important to check and clean up any data here to avoid issues injection attacks.
 
-![Uniform Resource Locator](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Uniform%20Resource%20Locator.png?raw=true)
+![Uniform Resource Locator](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Uniform%20Resource%20Locator.png?raw=true)
 
 ---
 
