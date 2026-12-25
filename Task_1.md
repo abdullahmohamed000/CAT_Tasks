@@ -206,4 +206,18 @@ Examples of Referrer-Policy:
 ![Security Headers](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Security%20Headers.png?raw=true)
 
 ---
+## Practical Task: Making HTTP Requests
 
+![Flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/HTTP%20Flag1.png?raw=true)
+
+![Flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/flag%20http.png?raw=true)
+
+![Flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Flag2http.png?raw=true)
+
+![Flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/flag2.png?raw=true)
+
+![Flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Flag3http.png?raw=true)
+
+![Flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Flag%203.png?raw=true)
+
+![Flag](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Complete%20task1.png?raw=true)
