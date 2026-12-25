@@ -157,4 +157,9 @@ HTTP Security Headers help improve the overall security of the web application b
 # Content-Security-Policy (CSP)
 A CSP header is an additional security layer that can help mitigate against common attacks like Cross-Site Scripting (XSS).
 example CSP header:
+
 ` Content-Security-Policy: default-src 'self'; script-src 'self' https://cdn.tryhackme.com; style-src 'self' `
+
+**default-src**: default policy of self, which means only the current website.
+**script-src** policy for where scripts can be loaded from, which is self along with scripts hosted on `https://cdn.tryhackme.com `
+**style-src** policy for where style CSS style sheets can be loaded from the current website (self).
