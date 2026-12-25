@@ -133,3 +133,5 @@ The **Status Code** is the number that tells you if the request succeeded or fai
 
 ![Status Line and Status Codes Task](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Status%20Line%20and%20Status%20Codes.png?raw=true)
 
+---
+
