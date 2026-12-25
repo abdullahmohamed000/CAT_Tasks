@@ -23,7 +23,7 @@ Type of Network:
 # IP Addresses (Internet Protocol)
 IP Address can be used as a way of identifying a host on a network for a period of time.
 
-![IP address](https://cdn-images.tryhackme.com/user-uploads/5de96d9ca744773ea7ef8c00/room-content/a0de0d68641982ddf1a8c5a9f1984c4c.png)
+![IP address](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/MAC.png?raw=true)
 
 IP address is a set of numbers that are divided into four octets. The value of each octet will summarise to be the IP address of the device on the network.
 
