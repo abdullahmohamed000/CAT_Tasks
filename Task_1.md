@@ -203,3 +203,6 @@ Examples of Referrer-Policy:
 
 - **strict-origin-when-cross-origin**: similar to strict-origin except for same-origin requests, where it sends the full URL path in the origin header.
 
+![Security Headers](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Security%20Headers.png?raw=true)
+
+
