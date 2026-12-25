@@ -14,7 +14,7 @@
   - There are many other Infrastructure components underpinning Web Applications (web servers , application servers , storage , networking devices).
   - WAF (Web Application Firewall) optional component for web applications. It helps filter out dangerous requests away from the Web Server and provides an element of protection.
 
-![Web Application Overview](https://raw.githubusercontent.com/abdullahmohamed000/CAT_Tasks/refs/heads/main/Web%20Application%20Overview.png)
+![Web Application Overview](https://github.com/abdullahmohamed000/CAT_Tasks/blob/main/Images/Web%20Application%20Overview.png?raw=true)
 
 ---
 ## Uniform Resource Locator
